@@ -4,3 +4,4 @@
 
 ## Conversation
 
+The game will begin on a welcome screen with two buttons for easy or hard mode selection. These buttons will be used to initialize the game model so that the right functions will be used to fire and place computer ships.The user will not be able to change the difficulty after beginning the game.
