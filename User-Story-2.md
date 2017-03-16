@@ -1,0 +1,3 @@
+As a player I want the Hard AI to place ships randomly so that I can't just shoot at predetermined spaces and win the game.
+
+Hard AI ship placement will need to be random for this to work. The ship must be assigned a random location which must then be checked against the locations of the other ships and that it's on the board. These checkers will have to look at the value of the ship's coordinates and compare them to the values of coordinates of all other ships. To test this the checkers will have to be tested against possible bad locations that the rng could choose for the computer's ships and see that they do in fact check that the locations are valid.
