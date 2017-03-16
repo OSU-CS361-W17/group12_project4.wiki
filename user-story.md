@@ -1,0 +1,1 @@
+as a developer i want the computer to fire more intelligently at the player's ships while in hard mode. specifically it should fire at random spaces on the board to search for a ship. when it finds  a ship it should continually fire around that spot until it sinks the ship. the computer should not fire on the same position twice.
